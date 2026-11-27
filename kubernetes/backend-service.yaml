@@ -1,0 +1,17 @@
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: backend-service
+  namespace: photomotion
+
+spec:
+  selector:
+    app: photomotion-backend
+
+  ports:
+    - port: 8000
+      targetPort: 8000
+
+  type: ClusterIP
+
